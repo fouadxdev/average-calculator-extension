@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Average Calculator",
+  "version": "1.0",
+  "description": "A simple Chrome extension to calculate the average of a list of numbers",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Average Calculator"
+  },
+  "permissions": []
+}

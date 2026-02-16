@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Average Calculator</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Average Calculator</h1>
+
+    <div class="input-section">
+      <label for="numbers-input">Enter numbers (separated by commas or spaces):</label>
+      <textarea id="numbers-input" placeholder="e.g. 1, 2, 3, 4, 5 or 1 2 3 4 5" rows="3"></textarea>
+    </div>
+
+    <button id="calculate-btn">Calculate Average</button>
+
+    <div id="error-message" class="error hidden"></div>
+
+    <div id="results" class="results hidden">
+      <div class="result-item">
+        <span class="result-label">Count:</span>
+        <span id="count" class="result-value">0</span>
+      </div>
+      <div class="result-item">
+        <span class="result-label">Sum:</span>
+        <span id="sum" class="result-value">0</span>
+      </div>
+      <div class="result-item">
+        <span class="result-label">Average:</span>
+        <span id="average" class="result-value">0</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
